@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="static/img/restaurant/icono_foodieAdmin.png" type="image/png">
+  <title>Sistema para Restaurantes en Perú | FoodiAdmin</title>
+  <meta name="description" content="Sistema para restaurantes y recreos en Perú. Controla mesas, pedidos, cocina, caja, inventario y facturación electrónica SUNAT desde cualquier dispositivo." />
+  <meta name="author" content="OVNIMO" />
+  <meta name="application-name" content="FoodiAdmin" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#080810" />
+  <link rel="canonical" href="https://ovnimo.com/servicios/restaurante" />
+  <link rel="alternate" hreflang="es-PE" href="https://ovnimo.com/servicios/restaurante" />
+  <link rel="alternate" hreflang="x-default" href="https://ovnimo.com/servicios/restaurante" />
+
+  <!-- Vista previa al compartir -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:site_name" content="FoodiAdmin por OVNIMO" />
+  <meta property="og:url" content="https://ovnimo.com/servicios/restaurante" />
+  <meta property="og:title" content="Sistema para restaurantes: controla toda tu operación | FoodiAdmin" />
+  <meta property="og:description" content="Mesas, pedidos, cocina, caja, inventario y facturación electrónica SUNAT en un solo sistema. Solicita una demo gratuita." />
+  <meta property="og:image" content="https://ovnimo.com/static/img/restaurant/foodiadmin-home.webp" />
+  <meta property="og:image:secure_url" content="https://ovnimo.com/static/img/restaurant/foodiadmin-home.webp" />
+  <meta property="og:image:type" content="image/webp" />
+  <meta property="og:image:width" content="1358" />
+  <meta property="og:image:height" content="653" />
+  <meta property="og:image:alt" content="Panel de administración de FoodiAdmin para restaurantes" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sistema para restaurantes en Perú | FoodiAdmin" />
+  <meta name="twitter:description" content="Controla mesas, pedidos, cocina, caja, inventario y facturación SUNAT desde un solo sistema." />
+  <meta name="twitter:image" content="https://ovnimo.com/static/img/restaurant/foodiadmin-home.webp" />
+  <meta name="twitter:image:alt" content="Panel de administración de FoodiAdmin para restaurantes" />
+
+  <link rel="preload" href="static/img/restaurant/foodiadmin-home.webp" as="image" type="image/webp" fetchpriority="high" />
+
+  <!-- Información verificable para buscadores -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ovnimo.com/#website",
+        "url": "https://ovnimo.com/",
+        "name": "OVNIMO",
+        "inLanguage": "es-PE",
+        "publisher": { "@id": "https://ovnimo.com/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://ovnimo.com/servicios/restaurante#webpage",
+        "url": "https://ovnimo.com/servicios/restaurante",
+        "name": "Sistema para Restaurantes en Perú | FoodiAdmin",
+        "description": "Software para restaurantes y recreos en Perú con gestión de mesas, pedidos, cocina, caja, inventario y facturación electrónica SUNAT.",
+        "inLanguage": "es-PE",
+        "isPartOf": { "@id": "https://ovnimo.com/#website" },
+        "about": { "@id": "https://ovnimo.com/servicios/restaurante#software" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://ovnimo.com/static/img/restaurant/foodiadmin-home.webp",
+          "width": 1358,
+          "height": 653
+        },
+        "breadcrumb": { "@id": "https://ovnimo.com/servicios/restaurante#breadcrumb" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://ovnimo.com/servicios/restaurante#software",
+        "name": "FoodiAdmin",
+        "url": "https://ovnimo.com/servicios/restaurante",
+        "description": "Sistema integral de gestión para restaurantes, recreos, pollerías y negocios gastronómicos con atención por mesas.",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Software de gestión para restaurantes",
+        "operatingSystem": "Web",
+        "browserRequirements": "Requiere un navegador web moderno",
+        "inLanguage": "es-PE",
+        "image": "https://ovnimo.com/static/img/restaurant/foodiadmin-home.webp",
+        "screenshot": "https://ovnimo.com/static/img/restaurant/foodiadmin-home.webp",
+        "featureList": [
+          "Gestión de mesas y pedidos",
+          "Pedidos de cocina en tiempo real",
+          "Control de caja e inventario",
+          "Gestión de personal y permisos",
+          "Reportes de ventas",
+          "Facturación electrónica SUNAT"
+        ],
+        "offers": {
+          "@type": "AggregateOffer",
+          "url": "https://ovnimo.com/servicios/restaurante#pricing",
+          "priceCurrency": "PEN",
+          "lowPrice": "64.90",
+          "highPrice": "94.90",
+          "offerCount": 2,
+          "availability": "https://schema.org/InStock"
+        },
+        "provider": { "@id": "https://ovnimo.com/#organization" },
+        "areaServed": [
+          { "@type": "Country", "name": "Perú" },
+          { "@type": "Place", "name": "Latinoamérica" }
+        ],
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Restaurantes, recreos y negocios gastronómicos"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://ovnimo.com/#organization",
+        "name": "OVNIMO",
+        "url": "https://ovnimo.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ovnimo.com/static/img/ovnimo-2-630x396.png"
+        },
+        "email": "hola@ovnimo.com",
+        "telephone": "+51 927 106 331",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+51 927 106 331",
+          "email": "hola@ovnimo.com",
+          "availableLanguage": "Spanish",
+          "areaServed": "PE"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://ovnimo.com/servicios/restaurante#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "OVNIMO",
+            "item": "https://ovnimo.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "FoodiAdmin",
+            "item": "https://ovnimo.com/servicios/restaurante"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ovnimo.com/servicios/restaurante#faq-schema",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Necesito instalar o configurar el sistema por mi cuenta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Nuestro equipo realiza la configuración inicial y te acompaña durante la puesta en marcha."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué incluye la semana de prueba?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes probar las funciones operativas del sistema durante siete días. La facturación electrónica SUNAT se activa con el Plan Plus."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuántos dispositivos pueden conectarse?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes conectar los dispositivos que necesite tu equipo. Durante la implementación configuramos los usuarios y equipos de cada área."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo emitir boletas y facturas SUNAT?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. El Plan Plus permite emitir boletas, facturas, notas de crédito y notas de débito electrónicas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué equipos necesito para empezar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La configuración habitual utiliza una computadora, un router, una impresora térmica y tablets o celulares para el equipo. Si te falta algún equipo, te orientamos antes de implementar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo obtengo soporte?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes comunicarte con nuestro equipo por WhatsApp para resolver dudas o reportar una incidencia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Funciona para un recreo campestre?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. FoodiAdmin se adapta a restaurantes, recreos, pollerías y otros negocios gastronómicos con atención por mesas."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('foodiadmin-theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (error) {
+        /* La página conserva el tema oscuro si el almacenamiento no está disponible. */
+      }
+    }());
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="static/css/services/restaurant.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://ovnimo.com/#organization",
+        "name": "OVNIMO",
+        "url": "https://ovnimo.com/",
+        "logo": "https://ovnimo.com/static/img/restaurant/icono_foodieAdmin.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+51-950-078-909",
+          "contactType": "sales",
+          "areaServed": "PE",
+          "availableLanguage": ["es"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ovnimo.com/#website",
+        "url": "https://ovnimo.com/",
+        "name": "OVNIMO",
+        "publisher": { "@id": "https://ovnimo.com/#organization" },
+        "inLanguage": "es-PE"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://ovnimo.com/servicios/restaurante#webpage",
+        "url": "https://ovnimo.com/servicios/restaurante",
+        "name": "FoodiAdmin | Sistema para Restaurantes y Recreos en Perú",
+        "description": "FoodiAdmin es un sistema para restaurantes y recreos en Perú. Gestiona mesas, pedidos, caja, inventario y facturación electrónica SUNAT desde cualquier dispositivo.",
+        "isPartOf": { "@id": "https://ovnimo.com/#website" },
+        "about": { "@id": "https://ovnimo.com/servicios/restaurante#software" },
+        "inLanguage": "es-PE"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://ovnimo.com/servicios/restaurante#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://ovnimo.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Sistema para restaurantes", "item": "https://ovnimo.com/servicios/restaurante" }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://ovnimo.com/servicios/restaurante#software",
+        "name": "FoodiAdmin",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Software de gestión de restaurantes",
+        "operatingSystem": "Web",
+        "url": "https://ovnimo.com/servicios/restaurante",
+        "image": "https://ovnimo.com/static/img/restaurant/FoodiAdmin-Restaurant-Management-Banner.png",
+        "description": "FoodiAdmin es un sistema para restaurantes y recreos que permite gestionar mesas, pedidos, caja, inventario, personal y facturación electrónica SUNAT desde cualquier dispositivo.",
+        "featureList": [
+          "Gestión de mesas en tiempo real",
+          "Pedidos desde celular a cocina",
+          "Control de caja y métodos de pago",
+          "Inventario con descuento automático",
+          "Gestión de personal y permisos",
+          "Facturación electrónica SUNAT",
+          "Reportes y estadísticas"
+        ],
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "PEN",
+          "lowPrice": "64.90",
+          "highPrice": "94.90",
+          "offerCount": 2,
+          "url": "https://ovnimo.com/servicios/restaurante#pricing"
+        },
+        "provider": { "@id": "https://ovnimo.com/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ovnimo.com/servicios/restaurante#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Necesito instalar algún programa?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. El equipo de FoodiAdmin se encarga de todas las instalaciones técnicas." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿La semana de prueba tiene restricciones?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Tienes acceso completo a todas las funciones. Cuando termine, tú decides si sigues. Para este caso no incluye la facturación electrónica, a menos que ya estés decidido en adquirir el Plan Plus." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuántos dispositivos pueden conectarse?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Los que necesites. Cada trabajador tiene su usuario y puede usarlo desde cualquier dispositivo. Además no es necesario tener conexión a internet para usar el sistema, a excepción de la facturación electrónica." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo emitir boletas y facturas SUNAT?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sí. Boletas, facturas, notas de crédito y débito directo a SUNAT. También notas simples convertibles. Todo incluido en el Plan Plus." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué necesito para empezar?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Necesitas contar con una computadora, una tablet, un router y una impresora térmica. Si no dispones de alguno de estos equipos, el equipo te asesora y acompaña durante todo el proceso de compra." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo obtengo soporte?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Por WhatsApp, con respuesta en minutos. Soporte 24/7 porque los restaurantes no tienen horario de oficina." }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Funciona para un recreo campestre?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sí. FoodiAdmin está diseñado para restaurantes, recreos, pollerías y otros negocios similares, adaptándose fácilmente a su forma de trabajo." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+<!-- ============== NAVBAR ============== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="FoodiAdmin, volver al inicio">
+      <img src="static/img/restaurant/icono_foodieAdmin.png" class="logo-img" alt="" width="45" height="45">
+      <span class="logo-lockup">
+        <span class="logo-text">Foodi<strong>Admin</strong></span>
+      </span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Navegación de FoodiAdmin">
+      <a href="#gallery"       class="nav-link">Galería</a>
+      <a href="#como-funciona" class="nav-link">Cómo funciona</a>
+      <a href="#features"      class="nav-link">Qué incluye</a>
+      <a href="#facturacion"   class="nav-link">Facturación</a>
+      <a href="#pricing"       class="nav-link">Precios</a>
+      <a href="#faq"           class="nav-link">Preguntas</a>
+      <a href="#contacto"      class="nav-link">Contacto</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar al modo claro" aria-pressed="false" title="Cambiar al modo claro">
+        <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path>
+        </svg>
+        <span class="sr-only" id="themeToggleLabel">Cambiar al modo claro</span>
+      </button>
+      <a href="#contacto" class="btn btn--gold btn--sm hide-mobile">Solicitar demo</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menú" aria-controls="navMenu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============== HERO ============== -->
+<main id="contenido-principal">
+
+<section class="hero" id="hero">
+  <canvas id="particles" class="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-layout">
+    <div class="hero-body">
+      <div class="hero-badge">
+        Sistema integral para restaurantes
+      </div>
+      <h1 class="hero-title">
+        <span>Sistema para restaurantes:</span><br/>
+        <em>de la mesa a la caja</em>
+      </h1>
+      <p class="hero-sub">
+        FoodiAdmin conecta mesas, pedidos, cocina, caja, inventario y facturación electrónica SUNAT en un solo sistema, fácil de usar por todo tu equipo.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#contacto" class="btn btn--gold btn--lg">Solicitar demo gratis</a>
+        <a href="#gallery" class="btn btn--glass btn--lg">Ver FoodiAdmin en acción</a>
+      </div>
+
+      <ul class="hero-proof" aria-label="Beneficios de la demostración">
+        <li>7 días de prueba</li>
+        <li>Configuración acompañada</li>
+        <li>Desde S/ 64.90 al mes para nuevos clientes</li>
+      </ul>
+    </div>
+
+    <div class="hero-product" aria-label="Vista del panel de FoodiAdmin">
+      <div class="product-window">
+        <div class="product-window__bar" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <strong>FoodiAdmin · Panel del negocio</strong>
+        </div>
+        <img src="static/img/restaurant/foodiadmin-home.webp"
+             alt="Panel de FoodiAdmin con ingresos por método de pago y evolución mensual"
+             width="1358" height="653" fetchpriority="high">
+      </div>
+      <div class="hero-product__status"><span></span> Información actualizada en tiempo real</div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+  </div>
+</section>
+
+<!-- ============== TRUST BAR ============== -->
+<section class="trust-bar">
+  <div class="container trust-inner">
+    <div class="trust-item">
+      <span class="trust-icon">⚡</span>
+      <div>
+        <strong>Implementación acompañada</strong>
+        <span>Configuramos el sistema contigo</span>
+      </div>
+    </div>
+
+    <div class="trust-sep"></div>
+    <div class="trust-item">
+      <span class="trust-icon">🛡️</span>
+      <div>
+        <strong>Soporte por WhatsApp</strong>
+        <span>Ayuda directa cuando la necesitas</span>
+      </div>
+    </div>
+    <div class="trust-sep"></div>
+    <div class="trust-item">
+      <span class="trust-icon">📱</span>
+      <div>
+        <strong>Todo tu equipo conectado</strong>
+        <span>PC, tablet y celular</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PHOTO SHOWCASE ============== -->
+<section class="photo-showcase" id="gallery" aria-labelledby="photo-showcase-title">
+  <div class="container">
+    <div class="sec-head photo-showcase__head">
+      <span class="chip">FoodiAdmin en acción</span>
+      <h2 id="photo-showcase-title">Tecnología que se integra a tu restaurante</h2>
+      <p>Conecta al equipo, agiliza cada pedido y mantén el control desde cualquier dispositivo.</p>
+    </div>
+  </div>
+
+  <div class="photo-marquee" role="region" aria-roledescription="carrusel" aria-label="Galería de FoodiAdmin" data-photo-carousel>
+    <div class="photo-marquee__viewport" tabindex="0" data-photo-viewport>
+      <div class="photo-marquee__track">
+        <div class="photo-marquee__group">
+          <figure class="photo-card" role="group" aria-label="1 de 5">
+            <img src="static/img/restaurant/Cocinatablet.webp" alt="Personal de cocina gestionando pedidos desde una tablet" width="4096" height="3072" loading="lazy" decoding="async">
+            <figcaption>Pedidos claros en cocina</figcaption>
+          </figure>
+          <figure class="photo-card" role="group" aria-label="2 de 5">
+            <img src="static/img/restaurant/CocinaTv.webp" alt="Pantalla de cocina mostrando pedidos en tiempo real" width="3612" height="2420" loading="lazy" decoding="async">
+            <figcaption>Todo actualizado en tiempo real</figcaption>
+          </figure>
+          <figure class="photo-card" role="group" aria-label="3 de 5">
+            <img src="static/img/restaurant/visualizarPedidoM.webp" alt="Vista móvil de un pedido en FoodiAdmin" width="3072" height="4096" loading="lazy" decoding="async">
+            <figcaption>Visualización clara de tus pedidos</figcaption>
+          </figure>
+          <figure class="photo-card" role="group" aria-label="4 de 5">
+            <img src="static/img/facturacion-electronica.jpg" alt="Gestión de facturación electrónica" width="760" height="507" loading="lazy" decoding="async">
+            <figcaption>Facturación electrónica integrada</figcaption>
+          </figure>
+          <figure class="photo-card" role="group" aria-label="5 de 5">
+            <img src="static/img/restaurant/PedidosCocina.webp" alt="Lista de pedidos de cocina ordenados por llegada" width="3072" height="4096" loading="lazy" decoding="async">
+            <figcaption>Atención según orden de llegada</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <button class="photo-marquee__button photo-marquee__button--prev" type="button"
+            data-photo-prev
+            aria-label="Ver imagen anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m15 18-6-6 6-6" />
+      </svg>
+    </button>
+    <button class="photo-marquee__button photo-marquee__button--next" type="button"
+            data-photo-next
+            aria-label="Ver imagen siguiente">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m9 18 6-6-6-6" />
+      </svg>
+    </button>
+  </div>
+</section>
+
+<!-- ============== CLIENTES ============== -->
+
+<section class="clients" id="clientes" aria-labelledby="clients-title">
+  <div class="container">
+    <div class="sec-head clients__head">
+      <span class="chip">Clientes que confían</span>
+      <h2 id="clients-title">
+        <span>Empresas que confían en</span>
+        <em>FoodiAdmin</em>
+      </h2>
+      <p>
+        Negocios gastronómicos que ya gestionan su operación con nosotros.
+      </p>
+    </div>
+  </div>
+
+  <div class="clients-carousel" role="region" aria-roledescription="carrusel" aria-label="Clientes de FoodiAdmin" data-clients-carousel>
+    <div class="clients-viewport" tabindex="0">
+      <div class="clients-track" data-clients-track>
+        <ul class="clients-group" data-clients-group aria-label="Empresas clientes">
+          <li class="client-logo">
+            <img src="static/img/restaurant/clients/logoMolleViejo.webp" alt="Recreo el Molle Viejo" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Recreo el Molle Viejo</span>
+          </li>
+          <li class="client-logo">
+            <img src="static/img/restaurant/clients/logoDonGato.webp" alt="Cevichería Don Gato" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Cevichería Don Gato</span>
+          </li>
+          <li class="client-logo">
+            <img src="static/img/restaurant/clients/logoLito’s.webp" alt="Cevichería Litós" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Cevichería Litós</span>
+          </li>
+          <li class="client-logo">
+            <img src="static/img/restaurant/clients/logoMily.webp" alt="Cevichería Mily" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Cevichería Mily</span>
+          </li>
+          <li class="client-logo client-logo--dark">
+            <img src="static/img/restaurant/clients/logoVillaBarboza.webp" alt="Recreo campestre Villa Barboza" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Recreo campestre Villa Barboza</span>
+          </li>
+          <li class="client-logo">
+            <img src="static/img/restaurant/clients/logoVillaMaynay.webp" alt="Recreo Villa Maynay" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Recreo Villa Maynay</span>
+          </li>
+          <li class="client-logo">
+            <img src="static/img/restaurant/clients/LogoElAngel.webp" alt="Restaurante El Ángel" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Restaurant El Ángel</span>
+          </li>
+          <li class="client-logo">
+            <img src="static/img/restaurant/clients/ElDelfinRojo.webp" alt="Marisqueria El Delfin Rojo" width="176" height="86" loading="lazy" decoding="async">
+            <span class="client-logo__name">Marisqueria El Delfín Rojo</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CÓMO FUNCIONA ============== -->
+<section class="how-it-works" id="como-funciona">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Empieza en <em>3 pasos</em></h2>
+      <p>
+        Te ayudamos a preparar el sistema, cargar la información de tu negocio y capacitar a tu equipo.
+      </p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div class="step-icon">📩</div>
+        <h3>Contáctanos</h3>
+        <p>
+          Cuéntanos cómo trabaja tu restaurante y qué necesitas controlar. Resolveremos tus dudas antes de iniciar.</p>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div class="step-icon">🍽️</div>
+        <h3>Configuración y capacitación</h3>
+        <p>
+          Configuramos tu carta, mesas, usuarios y caja. Después capacitamos al equipo que utilizará el sistema.
+        </p>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div class="step-icon">🚀</div>
+        <h3>¡Empieza a vender!</h3>
+        <p>
+          Tus meseros toman pedidos desde su celular, las órdenes llegan al instante a cocina y tú supervisas todo el movimiento del restaurante en tiempo real.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FEATURES ============== -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Qué incluye <em>FoodiAdmin</em></h2>
+    </div>
+
+    <!-- Feature 1: Mesas -->
+    <div class="feat-row">
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Gestión de mesas">
+          <video muted loop playsinline preload="none" poster="static/img/restaurant/foodiadmin1.webp" data-autoplay>
+            <source src="static/videos/restaurant/demo-mesas.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Gestión de Mesas</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Mesas</span>
+        <h3>Controla cada mesa en tiempo real</h3>
+        <p>
+          Visualiza cuáles están libres, ocupadas, reservadas o con cuenta impresa. Organiza las mesas por zonas y mueve pedidos cuando un cliente cambie de lugar.
+        </p>
+        <ul class="feat-checks">
+          <li>4 estados: libre, ocupada, reservada, cuenta impresa</li>
+          <li>Categorías con colores y destinos de cocina</li>
+          <li>Mover pedidos entre mesas con un clic</li>
+          <li>División de cuentas para pagos separados</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Feature 2: Pedidos -->
+    <div class="feat-row feat-row--reverse">
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Gestión de pedidos">
+          <video muted loop playsinline preload="none" poster="static/img/restaurant/visuEnProduccionimg.webp" data-autoplay>
+            <source src="static/videos/restaurant/demo-pedidos.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Pedidos Inteligentes</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Pedidos</span>
+        <h3>Del mesero a la cocina en segundos</h3>
+        <p>
+          Tu mesero toma el pedido desde su celular. La orden aparece inmediatamente en la pantalla de cocina, con los detalles del plato, las observaciones del cliente y el número de mesa. Sin papelitos, sin confusiones.
+        </p>
+        <ul class="feat-checks">
+          <li>Envío inmediato a cocina, cantina o bar</li>
+          <li>Observaciones con historial de modificaciones</li>
+          <li>Agregar platos a una orden ya enviada a cocina</li>
+          <li>Notificaciones push tipo llamada al mesero cuando el plato está listo</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Feature 3: Caja -->
+    <div class="feat-row">
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Control de caja">
+          <video muted loop playsinline preload="none" poster="static/img/restaurant/foodiadmin2.webp" data-autoplay>
+            <source src="static/videos/restaurant/demo-caja.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Control de Caja</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Caja</span>
+        <h3>Controla cada sol que entra y sale</h3>
+        <p>
+          Abre y cierra cajas con un monto inicial, registra ingresos y egresos, y organiza los cobros por método de pago. Al finalizar el turno, genera el reporte del día.
+        </p>
+        <ul class="feat-checks">
+          <li>Múltiples cajas independientes con nombre propio</li>
+          <li>Efectivo, tarjeta, Yape, Plin y otros métodos de pago</li>
+          <li>Reporte diario de caja imprimible con desglose completo</li>
+          <li>Historial de quién abrió y cerró cada caja</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Feature 4: Inventario -->
+    <div class="feat-row feat-row--reverse">
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Gestión de inventario">          <video muted loop playsinline preload="none" poster="static/img/restaurant/thumb-inventario.jpg" data-autoplay>
+            <source src="static/videos/restaurant/demo-inventario.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Inventario</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Inventario</span>
+        <h3>Tu stock siempre bajo control</h3>
+        <p>
+          Vincula cada plato con sus ingredientes. Cuando se vende un plato, el stock se descuenta automáticamente — con conversión de unidades incluida (kg a gramos, litros a mililitros). Además gestiona tus proveedores.
+        </p>
+        <ul class="feat-checks">
+          <li>Descuento automático de ingredientes por cada venta</li>
+          <li>Unidades: kg, gr, unidad, litro, ml — con conversión</li>
+          <li>Gestión de proveedores y clientes con RUC/DNI</li>
+          <li>Historial completo de movimientos y auditoría</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Feature 5: Personal -->
+    <div class="feat-row">
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Gestión de personal">
+                    <video muted loop playsinline preload="none" poster="static/img/restaurant/AgilizaAten.webp" data-autoplay>
+            <source src="static/videos/restaurant/demo-personal.mp4" type="video/mp4"/>
+            <source src="static/videos/restaurant/demo-personal.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Gestión de Personal</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Personal</span>
+        <h3>Cada persona en su rol, con sus permisos</h3>
+        <p>
+          Define meseros, cocineros, cajeros, repartidores y otros. Cada uno tiene permisos propios: quién puede crear, editar, eliminar o confirmar pedidos. Tú decides qué ve y qué hace cada uno.
+        </p>
+        <ul class="feat-checks">
+          <li>Roles configurables para meseros, cocina, caja, bar y reparto</li>
+          <li>Permisos por acción (crear, editar, eliminar, confirmar)</li>
+          <li>Reportes por mesero: cuánto vendió, qué mesas atendió</li>
+
+        </ul>
+      </div>
+    </div>
+
+    <!-- Feature 6: Delivery
+    <div class="feat-row feat-row--reverse">
+      <div class="feat-media">
+                <div class="video-wrap" data-video-window data-video-title="Delivery">
+          <video muted loop playsinline preload="none" poster="static/img/restaurant/thumb-delivery.jpg" data-autoplay>
+            <source src="static/videos/restaurant/demo-delivery.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Delivery</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Delivery</span>
+        <h3>Llega más lejos con tu comida</h3>
+        <p>
+          Activa delivery desde tu panel, configura precio y distancia máxima. Tu cliente pide desde la app Neeva, tú recibes la orden con su ubicación GPS y asignas un repartidor.
+        </p>
+        <ul class="feat-checks">
+          <li>Precio y distancia máxima configurables</li>
+          <li>GPS del cliente en el mapa</li>
+          <li>Repartidores como usuarios del sistema</li>
+          <li>Historial completo de entregas</li>
+        </ul>
+      </div>
+    </div>
+
+    -->
+
+    <!-- Feature 7: Impresora -->
+    <div class="feat-row feat-row--reverse" data-animate>
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Impresión de comprobantes">
+          <video muted loop playsinline preload="none" poster="static/img/restaurant/thumb-impresora.jpg" data-autoplay>
+            <source src="static/videos/restaurant/demo-impresora.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Impresora Térmica</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Impresora</span>
+        <h3>Imprime tickets, boletas y reportes</h3>
+        <!-- <p>
+          Imprime pre-cuentas, comprobantes SUNAT con logo y QR, y el cierre de caja diario.
+        </p> -->
+        <ul class="feat-checks">
+          <!-- <li>Ticket cocina: letra grande, observaciones resaltadas</li> -->
+          <li>Comprobante SUNAT con logo y código QR</li>
+          <li>Múltiples impresoras: por categoría o por caja</li>
+          <li>Reporte de cierre de caja imprimible</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Feature 8: App Neeva -->
+    <!-- <div class="feat-row feat-row--reverse" data-animate>
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Aplicación Neeva">
+          <video muted loop playsinline preload="metadata" poster="static/img/restaurant/thumb-neeva.jpg" data-autoplay>
+            <source src="static/videos/restaurant/demo-neeva.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: App Neeva</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">App Neeva</span>
+        <h3>Tus clientes piden desde su celular</h3>
+        <p>
+          La app Neeva permite a tus clientes ver tu carta, hacer pedidos, reservar mesa o pedir delivery. Escanean un QR, eligen sus platos y la orden llega directo a tu sistema.
+        </p>
+        <ul class="feat-checks">
+          <li>Carta digital con QR: el cliente escanea y pide</li>
+          <li>3 tipos de reserva: en mesa, para llevar, delivery</li>
+          <li>Historial de pedidos y favoritos</li>
+          <li>Disponible en Google Play</li>
+        </ul>
+      </div>
+    </div> -->
+
+    <!-- Feature 9: Reportes -->
+    <div class="feat-row" data-animate>
+      <div class="feat-media">
+        <div class="video-wrap" data-video-window data-video-title="Panel y reportes">
+          <video muted loop playsinline preload="none" poster="static/img/restaurant/thumb-reportes.jpg" data-autoplay>
+            <source src="static/videos/restaurant/demo-reportes.mp4" type="video/mp4"/>
+          </video>
+          <div class="video-placeholder">
+            <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+            <span>Demostración: Panel y Reportes</span>
+          </div>
+        </div>
+      </div>
+      <div class="feat-text">
+        <span class="feat-label">Panel y Reportes</span>
+        <h3>Entiende tu negocio con números claros</h3>
+        <p>
+          Tu panel muestra ingresos por método de pago, boletas y facturas emitidas, platos más vendidos, mesas que más facturan y rendimiento de cada mesero. Todo con gráficos fáciles de leer.
+        </p>
+        <ul class="feat-checks">
+          <li>Ingresos mensuales desglosados por método de pago</li>
+          <li>Top 5 mesas y platos más vendidos</li>
+          <li>Reporte por mesero: ventas, mesas atendidas</li>
+          <li>Auditoría: quién eliminó qué y cuándo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FACTURACIÓN SUNAT (DEDICADA) ============== -->
+<section class="billing" id="facturacion">
+  <div class="container">
+    <div class="sec-head">
+      <span class="chip chip--green">Facturación Electrónica</span>
+      <h2>Cumple con SUNAT<br/><em>sin complicaciones</em></h2>
+      <p>
+        Emite boletas, facturas, notas de crédito y notas de débito directamente desde el sistema. Todo con validación en tiempo real de SUNAT.
+      </p>
+    </div>
+
+    <div class="billing-showcase">
+      <div class="video-wrap video-wrap--wide">
+                <video muted loop playsinline preload="none" poster="static/img/restaurant/thumb-facturacion.jpg" data-autoplay>
+          <source src="static/videos/restaurant/demo-facturacion.mp4" type="video/mp4"/>
+        </video>
+        <div class="video-placeholder">
+          <div class="play-btn"><svg viewBox="0 0 24 24" width="32" height="32"><path fill="#fff" d="M8 5v14l11-7z"/></svg></div>
+          <span>Demostración: Facturación Electrónica SUNAT</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="billing-grid">
+      <div class="billing-col">
+        <div class="bill-card">
+          <h4>5 tipos de comprobante</h4>
+          <ul>
+            <li>✓ Boleta de Venta Electrónica</li>
+            <li>✓ Factura Electrónica</li>
+            <li>✓ Nota de Crédito</li>
+            <li>✓ Nota de Débito</li>
+            <li>✓ Nota Simple (interna)</li>
+          </ul>
+        </div>
+
+        <div class="bill-card">
+          <h4>Consulta DNI y RUC al instante</h4>
+          <ul>
+            <li>✓ DNI (8 dígitos) → nombre completo</li>
+            <li>✓ RUC (11 dígitos) → razón social y dirección</li>
+            <li>✓ Carnet de extranjería soportado</li>
+          </ul>
+        </div>
+
+        <div class="bill-card">
+          <h4>Gestión de comprobantes</h4>
+          <ul>
+            <li>✓ Reporte en Excel para tu contador</li>
+            <li>✓ Estado: aceptado, en proceso o rechazado</li>
+            <li>✓ Reenvío automático o manual ante errores</li>
+            <li>✓ Envío por correo electrónico o WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="billing-col">
+        <div class="bill-card">
+          <h4>Respuesta SUNAT en tiempo real</h4>
+          <ul>
+            <li>✓ Envío directo a SUNAT</li>
+            <li>✓ Respuesta oficial al instante</li>
+            <li>✓ PDF, XML y CDR guardados</li>
+
+          </ul>
+        </div>
+
+        <div class="bill-card">
+          <h4>Nota Simple → Boleta/Factura</h4>
+          <ul>
+            <li>✓ Emite Nota Simple al instante</li>
+            <li>✓ Conviértela después a Boleta o Factura</li>
+            <li>✓ Sin perder información de la orden</li>
+          </ul>
+        </div>
+
+        <div class="bill-card">
+          <h4>Impresión y QR</h4>
+          <ul>
+            <li>✓ Comprobante con logo de tu negocio</li>
+            <li>✓ Código QR en cada comprobante</li>
+            <li>✓ Historial por mes y tipo</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== DIFFERENTIATOR ============== -->
+<section class="differentiator">
+  <div class="container">
+    <div class="sec-head differentiator-head">
+      <span class="chip">¿Por qué elegirnos?</span>
+      <h2>Lo que nos hace <em>diferentes</em></h2>
+      <p>
+        Diseñado para operar rápido, sin perder control. Más claridad para tu equipo, más confianza para tus clientes.
+      </p>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-card">
+        <div class="diff-card-top">
+          <span class="diff-emoji">⚡</span>
+        </div>
+        <h4>Soporte oportuno</h4>
+        <p>Recibe ayuda por WhatsApp para resolver dudas e incidencias durante la operación.</p>
+      </div>
+
+      <div class="diff-card">
+        <div class="diff-card-top">
+          <span class="diff-emoji">🔒</span>
+        </div>
+        <h4>Respaldos programados</h4>
+        <p>Protegemos la información de tu negocio con copias de seguridad periódicas y acompañamiento ante incidencias.</p>
+      </div>
+      <div class="diff-card">
+        <div class="diff-card-top">
+          <span class="diff-emoji">🧾</span>
+        </div>
+        <h4>Mejoramos contigo</h4>
+        <p>Evaluamos las sugerencias de nuestros clientes para seguir optimizando los flujos de trabajo del sistema.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============== PRICING ============== -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="sec-head">
+      <span class="chip">Precios</span>
+      <h2>Planes diseñados para<br/><em>tu restaurante</em></h2>
+      <p>Elige el plan que mejor se adapte a tu negocio. Todos incluyen implementación acompañada y soporte por WhatsApp.</p>
+    </div>
+
+    <!-- Billing Toggle -->
+    <div class="pricing-toggle" id="billingToggle" role="group" aria-label="Periodo de facturación" data-billing="monthly">
+      <button type="button" class="toggle-option active" data-billing-option="monthly" aria-pressed="true">Mensual</button>
+      <button type="button" class="toggle-option" data-billing-option="annual" aria-pressed="false">Anual</button>
+    </div>
+
+    <!-- Pricing Plans -->
+    <div class="pricing-row">
+      <!-- Plan 1: Estándar -->
+      <div class="price-card price-card--featured price-card--discounted" data-plan="standard">
+        <span class="price-card__eyebrow" data-pricing-period="monthly">Más elegido</span>
+        <h3>Plan Estándar</h3>
+
+        <div class="promotion-label monthly-discount" data-pricing-period="monthly">
+          <span class="badge-reason" data-promotion-reason>Precio promocional</span>
+          <span class="badge-separator" aria-hidden="true">·</span>
+          <span class="badge-percent" data-promotion-percent>Ahorra 44.53%</span>
+        </div>
+        <div class="promotion-label annual-discount" data-pricing-period="annual" hidden>
+          <span class="badge-reason" data-promotion-reason>Pago anual</span>
+          <span class="badge-separator" aria-hidden="true">·</span>
+          <span class="badge-percent" data-promotion-percent>Ahorra 15.61%</span>
+        </div>
+
+        <div class="price-section">
+
+          <div class="price-display">
+            <div class="price-current monthly-current" data-pricing-period="monthly">
+              <span class="price-currency">S/</span>
+              <span class="price-number" data-price-current>64.90</span>
+              <span class="period-label monthly-per">/mes</span>
+            </div>
+            <div class="price-current annual-current" data-pricing-period="annual" hidden>
+              <span class="price-currency">S/</span>
+              <span class="price-number" data-price-current>1,249</span>
+              <span class="period-label annual-per">/año</span>
+            </div>
+          </div>
+
+          <div class="price-original-display">
+            <div class="original-row monthly-original" data-pricing-period="monthly">
+              <span class="original-label" data-base-label>Precio regular</span>
+              <span class="original-price">S/ <span data-price-base>117.00</span><span class="price-per">/mes</span></span>
+            </div>
+            <div class="original-row annual-original" data-pricing-period="annual" hidden>
+              <span class="original-label" data-base-label>Precio anual regular</span>
+              <span class="original-price">S/ <span data-price-base>1,480</span><span class="price-per">/año</span></span>
+            </div>
+          </div>
+
+          <p class="promotion-terms monthly-terms" data-pricing-period="monthly" data-promotion-terms>Precio promocional para nuevos clientes durante los primeros 6 meses. Desde el mes 7 se aplica la tarifa regular.</p>
+        </div>
+
+        <div class="price-free">El sistema completo para tu restaurante</div>
+
+        <ul class="price-list">
+          <li>✓ <span>Usuarios ilimitados para tu equipo</span></li>
+          <li>✓ <span>Mesas ilimitadas</span></li>
+          <li>✓ <span>Inventario sincronizado</span></li>
+          <li>✓ <span>Gestión de personal y permisos</span></li>
+          <li>✓ <span>Reportes y estadísticas</span></li>
+          <li>✓ <span>División de cuentas</span></li>
+          <li>✓ <span>Cierre de caja detallado</span></li>
+          <li>✓ <span>Impresión de cuentas en impresora térmica</span></li>
+          <li>✓ <span>Historial de anulaciones y sus motivos</span></li>
+          <li>✓ <span>Soporte por WhatsApp</span></li>
+        </ul>
+
+        <a href="https://api.whatsapp.com/send/?phone=%2B51927106331&text=Quiero+info+del+plan+estándar+FoodiAdmin" target="_blank" rel="noopener" class="btn btn--gold btn--block" data-lead-context="plan_standard">Solicitar demo</a>
+      </div>
+
+      <!-- Plan 2: Plus -->
+      <div class="price-card price-card--discounted" data-plan="plus">
+        <span class="price-card__eyebrow" data-pricing-period="annual" hidden>Más elegido</span>
+        <h3>Plan Plus</h3>
+
+        <div class="promotion-label monthly-discount" data-pricing-period="monthly">
+          <span class="badge-reason" data-promotion-reason>Precio promocional</span>
+          <span class="badge-separator" aria-hidden="true">·</span>
+          <span class="badge-percent" data-promotion-percent>Ahorra 38.38%</span>
+        </div>
+        <div class="promotion-label annual-discount" data-pricing-period="annual" hidden>
+          <span class="badge-reason" data-promotion-reason>Pago anual</span>
+          <span class="badge-separator" aria-hidden="true">·</span>
+          <span class="badge-percent" data-promotion-percent>Ahorra 8.16%</span>
+        </div>
+
+        <div class="price-section">
+
+          <div class="price-display">
+            <div class="price-current monthly-current" data-pricing-period="monthly">
+              <span class="price-currency">S/</span>
+              <span class="price-number" data-price-current>94.90</span>
+              <span class="period-label monthly-per">/mes</span>
+            </div>
+            <div class="price-current annual-current" data-pricing-period="annual" hidden>
+              <span class="price-currency">S/</span>
+              <span class="price-number" data-price-current>1,699</span>
+              <span class="period-label annual-per">/año</span>
+            </div>
+          </div>
+
+          <div class="price-original-display">
+            <div class="original-row monthly-original" data-pricing-period="monthly">
+              <span class="original-label" data-base-label>Precio regular</span>
+              <span class="original-price">S/ <span data-price-base>154.00</span><span class="price-per">/mes</span></span>
+            </div>
+            <div class="original-row annual-original" data-pricing-period="annual" hidden>
+              <span class="original-label" data-base-label>Precio anual regular</span>
+              <span class="original-price">S/ <span data-price-base>1,850</span><span class="price-per">/año</span></span>
+            </div>
+          </div>
+
+          <p class="promotion-terms monthly-terms" data-pricing-period="monthly" data-promotion-terms>Precio promocional para nuevos clientes durante los primeros 6 meses. Desde el mes 7 se aplica la tarifa regular.</p>
+        </div>
+
+        <div class="price-free">Todo el Plan Estándar más facturación electrónica</div>
+
+        <ul class="price-list">
+          <li>✓ <span>Todas las características del Plan Estándar</span></li>
+          <li>✓ <span>Facturación electrónica ilimitada SUNAT (con Drilofact)</span></li>
+          <li>✓ <span>Reporte mensual en Excel para tu contador</span></li>
+          <li>✓ <span>Reenvío automático y manual de comprobantes que presentaron algún error técnico, como fallas en la conexión a internet.</span></li>
+          <li>✓ <span>Sistema de notificación para meseros, tipo llamada, que alerta de forma inmediata cuando el pedido está listo.</span></li>
+          <!-- <li>✓ <span>Reportes financieros avanzados</span></li> -->
+          <li>✓ <span>Automatización de procesos mejorada</span></li>
+          <li>✓ <span>Validación de Yapes</span></li>
+          <li>✓ <span>Módulo Asistencia</span></li>
+          <li>✓ <span>Prioridad en soporte técnico</span></li>
+        </ul>
+
+        <a href="https://api.whatsapp.com/send/?phone=%2B51927106331&text=Quiero+info+del+plan+plus+FoodiAdmin" target="_blank" rel="noopener" class="btn btn--gold btn--block" data-lead-context="plan_plus">Solicitar demo</a>
+      </div>
+
+      <!-- Plan 3: Empresarial -->
+      <div class="price-card" data-plan="enterprise">
+        <h3>Plan Empresarial</h3>
+
+        <div class="price-tag">
+          <span class="price-number price-number--small">A medida</span>
+        </div>
+
+        <div class="price-free">Solución personalizada para tu negocio</div>
+
+        <ul class="price-list">
+          <li>✓ <span>Todo del Plan Plus + personalizaciones</span></li>
+          <li>✓ <span>Múltiples sucursales con control centralizado</span></li>
+          <li>✓ <span>Página web corporativa personalizada</span></li>
+          <li>✓ <span>Integraciones con sistemas externos</span></li>
+          <li>✓ <span>API personalizada para tus necesidades</span></li>
+          <li>✓ <span>Soporte dedicado y más</span></li>
+        </ul>
+
+        <a href="https://api.whatsapp.com/send/?phone=%2B51927106331&text=Quiero+conocer+el+plan+empresarial+FoodiAdmin" target="_blank" rel="noopener" class="btn btn--outline btn--block" data-lead-context="plan_enterprise">Contactar ventas</a>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- ============== SHORT VIDEOS ============== -->
+<section class="short-videos" id="videos" aria-labelledby="short-videos-title">
+  <div class="container">
+    <div class="sec-head">
+      <span class="chip">FoodiAdmin en acción</span>
+      <h2 id="short-videos-title">Cada vez más restaurantes y recreos confían en FoodiAdmin</h2>
+      <p>Las vistas previas se reproducen sin sonido. Abre el reproductor completo para activar el audio y usar los controles.</p>
+    </div>
+
+    <div class="short-video-carousel" role="region" data-video-carousel aria-roledescription="carrusel" aria-label="Demostraciones breves de FoodiAdmin">
+      <div class="short-video-carousel__viewport" data-video-viewport tabindex="0">
+        <div class="short-video-carousel__track">
+          <article class="short-video-card" data-video-card>
+            <div class="short-video-card__media">
+              <video muted loop playsinline preload="metadata" poster="static/img/restaurant/Cocinatablet.webp" aria-label="Demostración de gestión de mesas">
+                <source data-src="static/videos/restaurant/demo-mesas.mp4" type="video/mp4">
+              </video>
+              <span class="short-video-card__hint">Vista previa sin sonido</span>
+              <button type="button" class="short-video-card__open" data-video-open aria-label="Abrir gestión de mesas con controles completos" title="Ver video completo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2H5v5H3V3Zm11 0h7v7h-2V5h-5V3Zm5 11h2v7h-7v-2h5v-5ZM3 14h2v5h5v2H3v-7Z"/></svg>
+                <span>Ver completo</span>
+              </button>
+              <button type="button" class="short-video-card__play" data-video-toggle aria-label="Reproducir gestión de mesas" aria-pressed="false">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <div class="short-video-card__body">
+              <span>Mesas</span>
+              <h3>Control en tiempo real</h3>
+            </div>
+          </article>
+
+          <article class="short-video-card" data-video-card>
+            <div class="short-video-card__media">
+              <video muted loop playsinline preload="metadata" poster="static/img/restaurant/flujoimg.webp" aria-label="Demostración del flujo de pedidos">
+                <source data-src="static/videos/restaurant/flujo.mp4" type="video/mp4">
+              </video>
+              <span class="short-video-card__hint">Vista previa sin sonido</span>
+              <button type="button" class="short-video-card__open" data-video-open aria-label="Abrir flujo de pedidos con controles completos" title="Ver video completo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2H5v5H3V3Zm11 0h7v7h-2V5h-5V3Zm5 11h2v7h-7v-2h5v-5ZM3 14h2v5h5v2H3v-7Z"/></svg>
+                <span>Ver completo</span>
+              </button>
+              <button type="button" class="short-video-card__play" data-video-toggle aria-label="Reproducir flujo de pedidos" aria-pressed="false">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <div class="short-video-card__body">
+              <span>Pedidos</span>
+              <h3>De la mesa a cocina</h3>
+            </div>
+          </article>
+
+          <article class="short-video-card" data-video-card>
+            <div class="short-video-card__media">
+              <video muted loop playsinline preload="metadata" poster="static/img/restaurant/visuEnProduccionimg.webp" aria-label="Panel de administración">
+                <source data-src="static/videos/restaurant/EnProduccion.mp4" type="video/mp4">
+              </video>
+              <span class="short-video-card__hint">Vista previa sin sonido</span>
+              <button type="button" class="short-video-card__open" data-video-open aria-label="Abrir panel de administración con controles completos" title="Ver video completo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2H5v5H3V3Zm11 0h7v7h-2V5h-5V3Zm5 11h2v7h-7v-2h5v-5ZM3 14h2v5h5v2H3v-7Z"/></svg>
+                <span>Ver completo</span>
+              </button>
+              <button type="button" class="short-video-card__play" data-video-toggle aria-label="Reproducir control de caja" aria-pressed="false">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <div class="short-video-card__body">
+              <span>Panel del administrador</span>
+              <h3>Cada movimiento en tiempo real</h3>
+            </div>
+          </article>
+
+          <article class="short-video-card" data-video-card>
+            <div class="short-video-card__media">
+              <video muted loop playsinline preload="metadata" poster="static/img/restaurant/AgilizaAten.webp" aria-label="Agiliza la atención">
+                <source data-src="static/videos/restaurant/AgilizaAten.mp4" type="video/mp4">
+              </video>
+              <span class="short-video-card__hint">Vista previa sin sonido</span>
+              <button type="button" class="short-video-card__open" data-video-open aria-label="Abrir atención de cantina con controles completos" title="Ver video completo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2H5v5H3V3Zm11 0h7v7h-2V5h-5V3Zm5 11h2v7h-7v-2h5v-5ZM3 14h2v5h5v2H3v-7Z"/></svg>
+                <span>Ver completo</span>
+              </button>
+              <button type="button" class="short-video-card__play" data-video-toggle aria-label="Reproducir gestión de personal" aria-pressed="false">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <div class="short-video-card__body">
+              <span>Cantina / Bar</span>
+              <h3>Atiende más rápido</h3>
+            </div>
+          </article>
+
+          <article class="short-video-card" data-video-card>
+            <div class="short-video-card__media">
+              <video muted loop playsinline preload="metadata" poster="static/img/restaurant/conUnClik.webp" aria-label="Demostración de registro de pedidos">
+                <source data-src="static/videos/restaurant/conUnClik.mp4" type="video/mp4">
+              </video>
+              <span class="short-video-card__hint">Vista previa sin sonido</span>
+              <button type="button" class="short-video-card__open" data-video-open aria-label="Abrir registro de pedidos con controles completos" title="Ver video completo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 3h7v2H5v5H3V3Zm11 0h7v7h-2V5h-5V3Zm5 11h2v7h-7v-2h5v-5ZM3 14h2v5h5v2H3v-7Z"/></svg>
+                <span>Ver completo</span>
+              </button>
+              <button type="button" class="short-video-card__play" data-video-toggle aria-label="Reproducir reportes del negocio" aria-pressed="false">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+              </button>
+            </div>
+            <div class="short-video-card__body">
+              <span>Pedidos</span>
+              <h3>Registra, revisa y envía pedidos a cocina en segundos.</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <button type="button" class="short-video-carousel__button short-video-carousel__button--prev" data-video-prev aria-label="Video anterior">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12l4.58-4.59z"/></svg>
+      </button>
+      <button type="button" class="short-video-carousel__button short-video-carousel__button--next" data-video-next aria-label="Video siguiente">
+        <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<dialog class="video-viewer" data-video-dialog aria-labelledby="video-viewer-title">
+  <div class="video-viewer__surface">
+    <header class="video-viewer__header">
+      <div>
+        <span>FoodiAdmin en acción</span>
+        <h3 id="video-viewer-title" data-video-dialog-title>Demostración</h3>
+      </div>
+      <button type="button" class="video-viewer__close" data-video-dialog-close aria-label="Cerrar reproductor">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4-6.3-6.3-6.3 6.3-1.4-1.4L9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3 1.4 1.4z"/></svg>
+      </button>
+    </header>
+    <video class="video-viewer__player" controls playsinline preload="metadata" data-video-dialog-player></video>
+  </div>
+</dialog>
+
+<!-- ============== FAQ ============== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="chip">Preguntas frecuentes</span>
+      <h2>Resolvemos <em>tus dudas</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Necesito instalar o configurar el sistema por mi cuenta?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>No. Nuestro equipo realiza la configuración inicial y te acompaña durante la puesta en marcha.</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Qué incluye la semana de prueba?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>Puedes probar las funciones operativas del sistema durante siete días. La facturación electrónica SUNAT se activa con el Plan Plus.</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Cómo se activa mi licencia?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>Elige tu plan mensual o anual. Una vez confirmado el pago del periodo que elegiste, activamos tu licencia para que puedas empezar a usar FoodiAdmin.</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Cuántos dispositivos pueden conectarse?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>Puedes conectar los dispositivos que necesite tu equipo. Durante la implementación configuramos los usuarios y equipos de cada área.</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Puedo emitir boletas y facturas SUNAT?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>Sí. El Plan Plus permite emitir boletas, facturas, notas de crédito y notas de débito electrónicas.</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Qué equipos necesito para empezar?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>La configuración habitual utiliza una computadora, un router, una impresora térmica y tablets o celulares para el equipo. Si te falta algún equipo, te orientamos antes de implementar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Cómo obtengo soporte?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>Puedes comunicarte con nuestro equipo por WhatsApp para resolver dudas o reportar una incidencia.</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">
+          <span>¿Funciona para un recreo campestre?</span>
+          <span class="faq-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>Sí. FoodiAdmin se adapta a restaurantes, recreos, pollerías y otros negocios gastronómicos con atención por mesas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section class="contact" id="contacto">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="chip">Contacto</span>
+        <h2>Prueba FoodiAdmin en tu propio restaurante</h2>
+        <p>Cuéntanos cómo trabaja tu equipo y te mostraremos cómo configurar FoodiAdmin para tu operación.</p>
+        <div class="contact-cards">
+          <a href="https://api.whatsapp.com/send/?phone=%2B51927106331&text=Hola%2C+quiero+solicitar+una+demo+de+FoodiAdmin" target="_blank" rel="noopener" class="contact-card" data-lead-context="contact_card"><span>📱</span><div><strong>WhatsApp</strong><span>+51 927 106 331</span></div></a>
+          <a href="mailto:hola@ovnimo.com?subject=Demo%20de%20FoodiAdmin" class="contact-card"><span>✉️</span><div><strong>Correo</strong><span>hola@ovnimo.com</span></div></a>
+          <div class="contact-card"><span>📍</span><div><strong>Operamos en</strong><span>Perú y toda Latinoamérica</span></div></div>
+        </div>
+
+      </div>
+      <div class="contact-form-box">
+        <form id="contactForm">
+          <h3>Solicita una demo gratuita</h3>
+          <p class="form-sub">Al enviar, abriremos WhatsApp con tus datos listos para compartir.</p>
+          <div class="field">
+            <label for="cf-name">Tu nombre <span aria-hidden="true">*</span></label>
+            <input type="text" id="cf-name" name="name" autocomplete="name" required placeholder="Ej: Carlos Ramírez">
+          </div>
+          <div class="field">
+            <label for="cf-restaurant">Nombre del restaurante o recreo <span aria-hidden="true">*</span></label>
+            <input type="text" id="cf-restaurant" name="restaurant" autocomplete="organization" required placeholder="Ej: La Buena Mesa">
+          </div>
+          <div class="field">
+            <label for="cf-phone">WhatsApp o teléfono</label>
+            <input type="tel" id="cf-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Ej: 987 654 321">
+          </div>
+          <div class="field">
+            <label for="cf-msg">¿Algo que quieras preguntarnos?</label>
+            <textarea id="cf-msg" name="message" rows="3" placeholder="Cuéntanos sobre tu negocio..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--gold btn--block">Solicitar demo por WhatsApp</button>
+          <p class="form-privacy">Usaremos tus datos únicamente para responder tu solicitud.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo-row">
+        <img src="static/img/restaurant/icono_foodieAdmin.png" alt="" width="38" height="38">
+        <span class="logo-text">Foodi<strong>Admin</strong></span>
+      </div>
+      <p>Gestión de mesas, cocina, caja, inventario y facturación electrónica en un solo sistema.</p>
+    </div>
+    <div class="footer-nav">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#features">Qué incluye</a>
+      <a href="#facturacion">Facturación</a>
+      <a href="#pricing">Precios</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="footer-contact">
+      <span>Desarrollado por</span>
+      <a href="/">OVNIMO</a>
+      <a href="mailto:hola@ovnimo.com">hola@ovnimo.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 FoodiAdmin por OVNIMO. Todos los derechos reservados.</p></div>
+</footer>
+
+<!-- ============== FLOATING WHATSAPP ============== -->
+  <a href="https://api.whatsapp.com/send/?phone=%2B51927106331&text=Hola%2C+quiero+solicitar+una+demo+de+FoodiAdmin" target="_blank" rel="noopener" class="float-wa" id="floatWA" aria-label="Solicitar una demo de FoodiAdmin por WhatsApp" data-lead-context="floating_button">
+  <svg viewBox="0 0 256 258" width="28" height="28" aria-hidden="true" focusable="false"><path fill="#25D366" d="M5.463 127.456c-.006 21.677 5.658 42.843 16.428 61.499L4.433 252.697l65.232-17.104a123 123 0 0 0 58.8 14.97h.054c67.815 0 123.018-55.183 123.047-123.01c.013-32.867-12.775-63.773-36.009-87.025c-23.23-23.25-54.125-36.061-87.043-36.076c-67.823 0-123.022 55.18-123.05 123.004"/><path fill="#FFF" d="M96.678 74.148c-2.386-5.303-4.897-5.41-7.166-5.503c-1.858-.08-3.982-.074-6.104-.074c-2.124 0-5.575.799-8.492 3.984c-2.92 3.188-11.148 10.892-11.148 26.561s11.413 30.813 13.004 32.94c1.593 2.123 22.033 35.307 54.405 48.073c26.904 10.609 32.379 8.499 38.218 7.967c5.84-.53 18.844-7.702 21.497-15.139c2.655-7.436 2.655-13.81 1.859-15.142c-.796-1.327-2.92-2.124-6.105-3.716s-18.844-9.298-21.763-10.361c-2.92-1.062-5.043-1.592-7.167 1.597c-2.124 3.184-8.223 10.356-10.082 12.48c-1.857 2.129-3.716 2.394-6.9.801c-3.187-1.598-13.444-4.957-25.613-15.806c-9.468-8.442-15.86-18.867-17.718-22.056c-1.858-3.184-.199-4.91 1.398-6.497c1.431-1.427 3.186-3.719 4.78-5.578c1.588-1.86 2.118-3.187 3.18-5.311c1.063-2.126.531-3.986-.264-5.579c-.798-1.593-6.987-17.343-9.819-23.64"/></svg>
+  <span class="float-wa-label">Solicitar demo</span>
+</a>
+
+<script src="static/js/restaurant-pricing-config.js"></script>
+<script src="static/js/restaurant.js"></script>
+</body>
+</html>
